@@ -1,0 +1,7 @@
+:HL["/ali-website-site/_next/static/chunks/3ui04t4lo1zwn.css","style"]
+:HL["/ali-website-site/_next/static/media/034111bd5fecc463-s.p.0m75r3fswdwux.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ali-website-site/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ali-website-site/_next/static/chunks/2590jrol3ap5s.css","style"]
+:HL["/ali-website-site/hero-consultant.gif","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"vGXeY8dSBF2BE-EU8gcOT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
